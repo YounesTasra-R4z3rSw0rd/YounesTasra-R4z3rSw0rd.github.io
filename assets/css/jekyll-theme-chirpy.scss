@@ -8,3 +8,100 @@
 ';
 
 /* append your custom style below */
+
+/* About page */
+.about-hero {
+  margin-bottom: 2rem;
+
+  .about-role {
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--heading-color);
+  }
+}
+
+.content .about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+
+  a {
+    padding: 0.25rem 0.75rem;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+
+    i {
+      margin-right: 0.25rem;
+    }
+  }
+}
+
+.content .about-org,
+.content .about-date {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted-color);
+}
+
+.about-timeline {
+  margin-left: 0.4rem;
+  border-left: 2px solid var(--main-border-color);
+
+  .about-entry {
+    position: relative;
+    padding: 0 0 1.25rem 1.5rem;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.4rem;
+      left: -7px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--link-color);
+    }
+
+    .about-date {
+      margin-bottom: 0;
+    }
+
+    h3 {
+      margin: 0.25rem 0 0;
+    }
+  }
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.about-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+
+  h3 {
+    margin: 0.75rem 0 0.25rem;
+    font-size: 1.15rem;
+  }
+
+  .about-links {
+    margin-top: auto;
+  }
+}

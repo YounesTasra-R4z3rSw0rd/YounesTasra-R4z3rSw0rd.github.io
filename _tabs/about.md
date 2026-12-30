@@ -4,67 +4,107 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## <strong><font color="DarkSlateGray">WhoAmI</font></strong>
-My name is <strong>Younes Tasra</strong>, and I'm an offensive Security Engineer @SEKERA-SERVICES. 
-
-## **<strong><font color="DarkSlateGray">Education</font></strong>**
-I recently graduated as an Engineer in Cybersecurity from the National School Of Applied Sciences of Oujda (<strong>ENSAO</strong>), Morocco
-
-## <strong><font color="DarkSlateGray">Projects</font></strong>
-#### <strong><font color="LightSlateGray">Stealth-Inj3ct0r</font></strong>
-> * Developed a command-line framework for evading Antivirus solutions using process injection techniques.
-> * Implemented over 15 process injection techniques and advanced evasion techniques.
-> * Designed a user-friendly command-line interface for easy generation of implants.
-> * <strong>Testing & Results:</strong> Successfully bypassed major antivirus solutions (Kaspersky, Defender, AVG, McAfee, Avast).
-
-#### <strong><font color="LightSlateGray">OpenSINT-Xplorer</font></strong>
-> * Developed a command-line framework that can be used to retrieve information from public sources.
-> * Functionalities:
->> * **Recon**: Perform subdomain discovery from over 20 sources, perform HTTP/HTTPS probing, IP Address enumeration, perform takeover attack checks on one or multiple domains, technology stack enumeration, retrieve juicy paths, parameters, and endpoints.
->> * **Profiles**: Find information about a person from public resources via email addresses, phone numbers, usernames, recent breaches, etc.
-
-## <strong><font color="DarkSlateGray">Certifications</font></strong>
-
-* <strong>eLearnSecurity Junior Penetration Tester (eJPT)</strong> (<em>Score: 94%</em>)
-
-<iframe src="/assets/img/About/eJPTv2-Certification.pdf" width="800" height="600" allow="autoplay"></iframe>
-
-## <strong><font color="DarkSlateGray">Extra Training</font></strong>
-
-* Active Directory Enumeration & Attacks — HackTheBox
-* <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-W16NF6ASEA.png" target="_blank">Offensive Pentesting Learning Path</a> — TryHackMe
-* <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-6WCF4ADN1N.png" target="_blank">Jr. Penetration Tester Learning Path</a> — TryHackMe
-
-<div style="display: flex;">
-<img src="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-6WCF4ADN1N.png" alt="" width="500" height="250" style="margin-right: 10px;">
-<img src="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-W16NF6ASEA.png" alt="" width="500" height="250" style="margin-right: 10px;">
+<div class="about-hero">
+  <p class="about-role">Offensive Security Consultant / Pentester at SEKERA</p>
+  <p>
+    I'm <strong>Younes Tasra</strong>, a penetration tester based in Casablanca, Morocco. For over two years I've been
+    testing web applications, APIs, Android apps, internal networks and Active Directory environments, including
+    engagements in the banking sector. I'm a <strong>Certified Red Team Expert (CRTE)</strong>, and I'm most interested in
+    red teaming, Windows security and using AI in penetration testing.
+  </p>
+  <p class="about-links">
+    <a href="https://www.linkedin.com/in/younes-tasra" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://twitter.com/YounesTasra" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+    <a href="https://app.hackthebox.com/profile/970515" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Hack The Box</a>
+  </p>
 </div>
 
+## Experience
 
-## <strong><font color="DarkSlateGray">Profiles</font></strong>
-
-<div style="text-align: center; display: flex; justify-content: center; align-items: center;">
-    <div style="display: inline-block; margin: 0 20px; vertical-align: middle;">
-        <script src="https://www.hackthebox.eu/badge/970515"></script>
-    </div>
-    <div style="display: inline-block; margin: 0 20px; vertical-align: middle;">
-        <script src="https://tryhackme.com/badge/1158609"></script>
-    </div>
+<div class="about-timeline">
+  <div class="about-entry">
+    <p class="about-date">2024 – Present</p>
+    <h3 id="sekera">Offensive Security Consultant / Pentester</h3>
+    <p class="about-org">SEKERA, Casablanca</p>
+    <ul>
+      <li>Penetration testing of web applications, APIs and Android apps</li>
+      <li>Active Directory security audits and internal infrastructure penetration tests</li>
+      <li>Source code reviews, configuration audits and phishing campaigns</li>
+      <li>Manual and AI-assisted testing, from reconnaissance to exploitation</li>
+      <li>Reporting, remediation support and technical discussions with clients</li>
+    </ul>
+  </div>
+  <div class="about-entry">
+    <p class="about-date">Feb – Aug 2024</p>
+    <h3 id="techso">Penetration Testing &amp; Red Teaming Intern</h3>
+    <p class="about-org">TECHSO GROUP, Casablanca</p>
+    <ul>
+      <li>Internal (Active Directory) and external (web application) penetration tests</li>
+      <li>Built Stealth-Inj3ct0r, a red team framework for generating implants, and evaluated how antivirus products detected them</li>
+    </ul>
+  </div>
 </div>
 
-## <strong><font color="DarkSlateGray">Find Me On</font></strong>
+## Certifications
 
-<p align="center">
-&nbsp; <a href="https://linkedin.com/in/younes-tasra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="" height="50" width="50" /></a>
-&nbsp; <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="" height="50" width="50" /></a>
-<a href="https://twitter.com/YounesTasra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="" height="50" width="50" /></a>
-&nbsp; <a href="https://tryhackme.com/p/R4z3rSw0rd" target="blank"><img align="center" src="https://authenticator.2stable.com/assets/img/2fa-services/Icons/tryhackme.com.svg" alt="" height="50" width="50" /></a>
-&nbsp; <a href="https://app.hackthebox.com/profile/970515" target="blank"><img align="center" src="https://app.hackthebox.com/images/HTB-favicon/favicon.ico" alt="" height="50" width="50" /></a>
-</p>
+<div class="about-grid">
+  <div class="about-card">
+    <a href="/assets/img/About/CRTE-Certification.pdf" target="_blank" rel="noopener"><img src="/assets/img/About/CRTE-Certification.webp" width="1200" height="928" alt="Certified Red Team Expert (CRTE) certificate awarded to Younes Tasra"></a>
+    <h3 id="crte">Certified Red Team Expert (CRTE)</h3>
+    <p class="about-org">Altered Security · May 2026</p>
+    <ul>
+      <li>Assessing a multi-domain, multi-forest Windows enterprise</li>
+      <li>Kerberos delegation and ACL abuse for privilege escalation</li>
+      <li>Lateral movement and persistence (Golden/Silver Tickets, DCSync, AdminSDHolder)</li>
+      <li>Cross-forest attacks and SQL Server trust abuse</li>
+      <li>MDE and WDAC evasion</li>
+    </ul>
+    <p class="about-links">
+      <a href="https://www.credential.net/dfbeb0da-dbce-416c-be4a-edb1cdeb3f2b" target="_blank" rel="noopener"><i class="fas fa-circle-check"></i> Verify</a>
+      <a href="/assets/img/About/CRTE-Certification.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+    </p>
+  </div>
+  <div class="about-card">
+    <a href="/assets/img/About/eJPTv2-Certification.pdf" target="_blank" rel="noopener"><img src="/assets/img/About/eJPTv2-Certification.webp" width="1200" height="927" alt="Junior Penetration Tester (eJPT) certificate awarded to Younes Tasra"></a>
+    <h3 id="ejpt">Junior Penetration Tester (eJPT)</h3>
+    <p class="about-org">INE · October 2023 · Score: 94%</p>
+    <ul>
+      <li>Penetration test of an internal network</li>
+      <li>Windows and Linux host exploitation</li>
+      <li>Web application testing</li>
+    </ul>
+    <p class="about-links">
+      <a href="https://certs.ine.com/3e1d1cd5-612d-4f56-97b4-21ac1459c4c9" target="_blank" rel="noopener"><i class="fas fa-circle-check"></i> Verify</a>
+      <a href="/assets/img/About/eJPTv2-Certification.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+    </p>
+  </div>
+</div>
 
-<!-- > * <a href="https://www.linkedin.com/in/younes-tasra-95a1a4234/" target="_blank">LinkedIn</a>
-> * <a href="https://twitter.com/YounesTasra" target="_blank">Twitter</a>
-> * <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="_blank">GitHub</a> -->
+**Currently preparing:** CWEE and CAPE (Hack The Box), and OSEP (OffSec). I also practice Active Directory exploitation on Hack The Box Pro Labs and machines, and study AV/EDR detection and evasion with the Sliver C2.
 
-<!-- > Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip } -->
+## Projects
+
+<div class="about-grid">
+  <div class="about-card">
+    <h3 id="stealth-inj3ct0r">Stealth-Inj3ct0r</h3>
+    <p>A command-line red team framework for generating and configuring implants.</p>
+    <ul>
+      <li>Over 15 process injection techniques, plus advanced evasion techniques</li>
+      <li>Bypassed Kaspersky, Defender, AVG, McAfee and Avast in testing</li>
+    </ul>
+  </div>
+  <div class="about-card">
+    <h3 id="opensint-xplorer">OpenSINT-Xplorer</h3>
+    <p>A command-line framework for collecting information from public sources.</p>
+    <ul>
+      <li><strong>Recon:</strong> subdomain discovery from over 20 sources, HTTP/HTTPS probing, takeover checks, technology detection, and discovery of paths, parameters and endpoints</li>
+      <li><strong>Profiles:</strong> lookups by email address, phone number, username and recent breaches</li>
+    </ul>
+  </div>
+</div>
+
+## Education
+
+**Engineering degree in Cybersecurity**, 2021 – 2024  
+National School of Applied Sciences of Oujda (ENSAO), Morocco
