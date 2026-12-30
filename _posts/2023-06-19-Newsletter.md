@@ -4,7 +4,6 @@ description: Writeup of an easy-rated Web Exploitation Challenge from CyberTalen
 date: 2023-06-19 12:00:00 -500
 categories: [Challenges, CyberTalents]
 tags: [Web Exploitation, Command Injection, Commix, Burpsuite]
-pin: true
 math: true
 mermaid: true
 image:

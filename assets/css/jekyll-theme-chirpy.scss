@@ -98,3 +98,81 @@
     margin-top: auto;
   }
 }
+
+/* ===== Machine writeups — scoped to .writeup, old posts untouched ===== */
+.writeup {
+  --wu: #3fb950; /* accent reads on both light and dark */
+}
+
+.writeup h2 {
+  margin-top: 2.6rem;
+  padding-bottom: 0.45rem;
+  font-size: 1.55rem;
+  border-bottom: 1px solid var(--main-border-color);
+}
+.writeup h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.32rem;
+  height: 1.05em;
+  margin-right: 0.6rem;
+  vertical-align: -0.17em;
+  border-radius: 3px;
+  background: var(--wu);
+}
+.writeup h3 {
+  margin-top: 1.9rem;
+  font-size: 1.18rem;
+}
+.writeup h3::before {
+  content: "\25B8"; /* ▸ */
+  margin-right: 0.45rem;
+  color: var(--wu);
+  font-weight: 700;
+}
+
+.writeup img {
+  display: block;
+  margin: 1.4rem auto 0.3rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+/* caption: italic line placed directly under an image */
+.writeup img + em {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-muted-color);
+  margin: 0 auto 1.3rem;
+}
+
+.writeup ol > li::marker { color: var(--wu); font-weight: 700; }
+.writeup ul > li::marker { color: var(--wu); }
+
+/* target info card */
+.wu-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  margin: 1.4rem 0 2rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card-bg);
+}
+.wu-meta > div {
+  padding: 0.7rem 0.95rem;
+  border-top: 3px solid var(--wu);
+  box-shadow: inset 1px 0 0 var(--main-border-color);
+}
+.wu-meta > div:first-child { box-shadow: none; }
+.wu-meta .k {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted-color);
+  margin-bottom: 0.2rem;
+}
+.wu-meta .v { font-weight: 600; font-size: 0.95rem; }
