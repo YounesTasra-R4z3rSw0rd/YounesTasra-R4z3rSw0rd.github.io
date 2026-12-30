@@ -6,8 +6,8 @@ order: 4
 
 <div class="about-hero">
   <p>
-    I'm Younes, a pentester at SEKERA. I've spent the last two years or so poking at web apps, APIs, Android apps and
-    Active Directory. I'm into red teaming, Windows internals and seeing how far AI can go in a pentest. I hack things,
+    Hey, I'm Younes, or <strong>s0lluX</strong> if you've run into me on Hack The Box. I'm a pentester at SEKERA, and
+    I've spent the last two years or so poking at web apps, APIs, Android apps and Active Directory. I'm into red teaming, Windows internals and seeing how far AI can go in a pentest. I hack things,
     then write about it here.
   </p>
   <p>
@@ -107,7 +107,3 @@ order: 4
   </div>
 </div>
 
-## Education
-
-**Engineering degree in Cybersecurity**, 2021 – 2024  
-National School of Applied Sciences of Oujda (ENSAO), Morocco
