@@ -5,18 +5,21 @@ order: 4
 ---
 
 <div class="about-hero">
-  <p class="about-role">Offensive Security Consultant / Pentester at SEKERA</p>
   <p>
-    I'm <strong>Younes Tasra</strong>, a penetration tester based in Casablanca, Morocco. For over two years I've been
-    testing web applications, APIs, Android apps, internal networks and Active Directory environments, including
-    engagements in the banking sector. I'm a <strong>Certified Red Team Expert (CRTE)</strong>, and I'm most interested in
-    red teaming, Windows security and using AI in penetration testing.
+    I'm Younes, a pentester at SEKERA. I've spent the last two years or so poking at web apps, APIs, Android apps and
+    Active Directory. I'm into red teaming, Windows internals and seeing how far AI can go in a pentest. I hack things,
+    then write about it here.
+  </p>
+  <p>
+    When I'm not hacking, I'm probably blundering a queen somewhere.
+    <a href="https://www.chess.com/member/meruemski" target="_blank" rel="noopener">Come play me</a>.
   </p>
   <p class="about-links">
     <a href="https://www.linkedin.com/in/younes-tasra" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
     <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
     <a href="https://twitter.com/YounesTasra" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
     <a href="https://app.hackthebox.com/profile/970515" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Hack The Box</a>
+    <a href="https://www.chess.com/member/meruemski" target="_blank" rel="noopener"><i class="fas fa-chess-knight"></i> Chess</a>
   </p>
 </div>
 
