@@ -10,9 +10,9 @@
   icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
   url:  'https://www.linkedin.com/in/younes-tasra'                  # Fill with your Linkedin homepage
 
-- type: email
-  icon: "fas fa-envelope"
-  noblank: true # open link in current tab
+- type: hackthebox
+  icon: "htb-icon"
+  url: "https://app.hackthebox.com/profile/970515"
 
 # - type: rss
 #   icon: "fas fa-rss"
