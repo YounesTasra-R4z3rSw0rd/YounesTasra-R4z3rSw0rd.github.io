@@ -16,7 +16,7 @@ order: 4
   </p>
   <p class="about-links">
     <a href="https://www.linkedin.com/in/younes-tasra" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-    <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://github.com/younestasra" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
     <a href="https://twitter.com/YounesTasra" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
     <a href="https://app.hackthebox.com/profile/970515" target="_blank" rel="noopener"><i class="fas fa-cube"></i> HTB</a>
     <a href="https://www.chess.com/member/meruemski" target="_blank" rel="noopener"><i class="fas fa-chess-knight"></i> Chess</a>

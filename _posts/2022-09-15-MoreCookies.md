@@ -19,14 +19,14 @@ image:
 
 ## **<strong><font color="Brown">Description</font></strong>**
 ***
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/2022-09-12%2021_37_04-picoCTF%20-%20picoGym%20%E2%80%94%20Mozilla%20Firefox.png" alt=""></center><center><em><figcaption>Challenge Description</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/2022-09-12%2021_37_04-picoCTF%20-%20picoGym%20%E2%80%94%20Mozilla%20Firefox.png" alt=""></center><center><em><figcaption>Challenge Description</figcaption></em></center></figure>
 
 
 ## **<strong><font color="Brown">Discovery</font></strong>**
 ***
 
 * **We are presented with the following web page :**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/2022-09-12%2021_54_07-More%20Cookies%20%E2%80%94%20Mozilla%20Firefox.png" alt=""></center><center><em><figcaption>http://mercury.picoctf.net:34962/</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/2022-09-12%2021_54_07-More%20Cookies%20%E2%80%94%20Mozilla%20Firefox.png" alt=""></center><center><em><figcaption>http://mercury.picoctf.net:34962/</figcaption></em></center></figure>
 
 * **Since the challenge title refers to ```Cookies```, let's check if there are some :**
 
@@ -36,11 +36,11 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 
 * **We have a cookie called ```auth_name``` which seems to be ```base64``` encoded.**
 * **Let's ```base64``` decode it using ```Cyberchef``` :**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/2022-09-12%2022_06_06-HACKING_MACHINE%20-%20VMware%20Workstation%2016%20Player%20(Non-commercial%20use%20only).png" alt=""></center><center><em><figcaption>CyberChef</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/2022-09-12%2022_06_06-HACKING_MACHINE%20-%20VMware%20Workstation%2016%20Player%20(Non-commercial%20use%20only).png" alt=""></center><center><em><figcaption>CyberChef</figcaption></em></center></figure>
 
 * **As you can see, the result also seems to be ```base64``` encoded :**
 * **Let's try decoding it one more time :**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/CyberCHEF.png" alt=""></center><center><em><figcaption>CyberChef</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/CyberCHEF.png" alt=""></center><center><em><figcaption>CyberChef</figcaption></em></center></figure>
 
 * **This time, we have some gibberish, unreadable piece of text.**
 * **This indicates that the ```cookie``` was ```encrypted```, as per the challenge description, and ```base64``` encoded twice**
@@ -61,7 +61,7 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 ***
 
 * **With that being said, we need to find a way to manipulate the cookie without decrypting it in order to become an ```admin``` user.**
-* **Another thing worth mentioning is that, if you take a closer look at the <a href="https://younestasra-r4z3rsw0rd.github.io/posts/MoreCookies/#description"><er>Challenge Description</er></a>, you will notice that the letters ```C```, ```B``` and ```C``` are strangely capitalized, which is an indication that ```CBC``` or ```Cipher Block Chaining``` is the encryption scheme used to encrypt the ```Cookie```.**
+* **Another thing worth mentioning is that, if you take a closer look at the <a href="https://younestasra.github.io/posts/MoreCookies/#description"><er>Challenge Description</er></a>, you will notice that the letters ```C```, ```B``` and ```C``` are strangely capitalized, which is an indication that ```CBC``` or ```Cipher Block Chaining``` is the encryption scheme used to encrypt the ```Cookie```.**
 
 ## **<strong><font color="Brown">Back to Basics </font></strong>**
 ***
@@ -85,13 +85,13 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 ### **<strong><font color="DarkCyan">ECB</font></strong>**
 * **```ECB```, or ```Electronic Codebook```, is one of the solutions provided to overcome this problem.** 
 * **The idea is to divide the data (plaintext) into multiple blocks and each block is encrypted separately using a block cipher algorithm with the same key.**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/picoctf1.png" alt=""></center><center><em><figcaption>Electronic Codebook (ECB) mode</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/picoctf1.png" alt=""></center><center><em><figcaption>Electronic Codebook (ECB) mode</figcaption></em></center></figure>
 
 * **The problem with ```ECB``` mode is that encrypting the same block of plaintext always yields the same block of ciphertext.**
 * **This can allow the attacker to detect whether two ```ECB``` encrypted messages are identical, or share a common prefix or substrings.** 
 * **Additionally, ```ECB mode``` is not ```semantically secure```, which means that observing ```ECB``` encrypted ciphertext can leak informations about the plaintext.**
 * **Let's take for example the following graphical demonstration i found on Wikipedia, where the same image is encrypted using both ```ECB``` mode and a ```semantically secure``` cipher mode like ```CBC```:**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/ECB%20Pinguin.png" alt=""></center><center><em><figcaption>ECB Penguin</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/ECB%20Pinguin.png" alt=""></center><center><em><figcaption>ECB Penguin</figcaption></em></center></figure>
 
 ***
 
@@ -101,7 +101,7 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 * **In other words, ```CBC``` mode links the output of one block to the input of the next block, which essentially ```randomise``` the encryption and hence generate distinct ciphertexts even if the same plaintext is encrypted multiple times.**
 * **For the first block, we use something called an ```Initialization Vector``` (IV), which is nothing more than a ```random array of bytes``` that has the same length of the blocks.**
 <br/>
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/CBC%20Encrypt.png" alt=""></center><center><em><figcaption>Cipher Block Chaining (CBC) mode Encryption</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/CBC%20Encrypt.png" alt=""></center><center><em><figcaption>Cipher Block Chaining (CBC) mode Encryption</figcaption></em></center></figure>
 
 ***
 
@@ -109,7 +109,7 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 * **As you can see in the representation below, the first ciphertext block is decrypted using the decryption key *(which is the same key used for encryption since we are working with symmetric encryption)* and XORing the result with the ```Initialization Vector``` (IV), which gives us the first plaintext block.**
 * **Now, moving to the next block, we decrypt the second ciphertext block and ```XOR``` the result with the previous ciphertext block which gives us the second plaintext block**
 * **And So On ...**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/CBC%20Decrypt.png" alt=""></center><center><em><figcaption>Cipher Block Chaining (CBC) mode Decryption</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/CBC%20Decrypt.png" alt=""></center><center><em><figcaption>Cipher Block Chaining (CBC) mode Decryption</figcaption></em></center></figure>
 
 ## **<strong><font color="Brown">Bit-Flipping Attack</font></strong>**
 
@@ -118,7 +118,7 @@ auth_name = L2M0a3lRaUd2bGNCcytsREhNTUNzSjhqQlQ3djljUCszeGl5RFlFdWlTQlc5b0c5ZW1I
 * **Now that we understand how ```CBC``` works, we can now talk about ```Bit-Flipping``` attack.**
 * **The main vulnerable part of ```CBC``` is that, it relies on the previous ciphertext block in order to encrypt/decrypt the next plaintext/ciphertext block, and this is exactly where the ```Bit-Flipping``` attack comes into play.**
 * **Let's see the visual representation of this attack in order to better understand how it works :**
-<figure><center><img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/main/Bit-Flipping.png" alt=""></center><center><em><figcaption>CBC Bit-Flipping Attack</figcaption></em></center></figure>
+<figure><center><img src="https://raw.githubusercontent.com/younestasra/YounesTasra.github.io_Img/main/Bit-Flipping.png" alt=""></center><center><em><figcaption>CBC Bit-Flipping Attack</figcaption></em></center></figure>
 
 * **As you can see, a <font color="Red">1-bit error</font> in the second ciphertext block :**
     * **Completely scambles the <font color="Red">plaintext block</font> which has the same index as the modified ciphertext;**
@@ -246,7 +246,7 @@ for byte_index in range(len(Raw_Cookie)) :
 
 ```
 * **The above script is very basic and simple, i wrote an improved and more verbose version, which walks you through the ```Bit-Flipping``` process and tells you where exactly it is taking place and makes you better understand the attack.** 
-* **You can find it <a href="https://github.com/YounesTasra-R4z3rSw0rd/AES-CBC-Bit-Flipping-Attack" target="_blank"><er>HERE</er></a>.**
+* **You can find it <a href="https://github.com/younestasra/AES-CBC-Bit-Flipping-Attack" target="_blank"><er>HERE</er></a>.**
 
 * **The entire process can be see in the clip below :**
 

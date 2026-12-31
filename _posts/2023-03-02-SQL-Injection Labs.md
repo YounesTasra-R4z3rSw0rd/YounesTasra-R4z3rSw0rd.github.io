@@ -45,12 +45,12 @@ SELECT * FROM products WHERE category = '' OR 1=1
 SELECT * FROM products WHERE category = '' OR 'a'='a' AND released = 1 
 ```
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab1.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab1.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%231/Lab-1.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%231/Lab-1.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%231/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%231/requirements.txt" target="_blank"><er>Requirements</er></a>:
 ```console
 $ pip3 install -r requirements.txt
 ```
@@ -104,12 +104,12 @@ SELECT * FROM content WHERE username='administrator'
 SELECT * FROM content WHERE username='randomusername' OR 1=1--' AND password='p@$$w0rd'
 ```
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab2.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab2.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%232/Lab-2.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%232/Lab-2.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%232/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%232/requirements.txt" target="_blank"><er>Requirements</er></a>:
 ```console
 $ pip3 install -r requirements.txt
 ```
@@ -163,13 +163,13 @@ The goal of this lab is to figure out the number of columns returned by the quer
 
 > ***The number of columns is then ```3```***
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab3.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab3.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
 
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%233/Lab-3.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%233/Lab-3.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%233/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%233/requirements.txt" target="_blank"><er>Requirements</er></a>:
 ```console
 $ pip3 install -r requirements.txt
 ```
@@ -227,7 +227,7 @@ To do so, we will incrementally submit a series of ```UNION SELECT``` payloads t
 
 **📍 Finding columns containing text:**
 1. Copy the string provided in the Lab:
-![String Data](https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/main/SQL%20Injection/Lab%234/2023-02-17%2018_14_48-SQL%20injection%20UNION%20attack%2C%20finding%20a%20column%20containing%20text%20%E2%80%94%20Mozilla%20Firefox.png)
+![String Data](https://raw.githubusercontent.com/younestasra/Web-Security-Academy/main/SQL%20Injection/Lab%234/2023-02-17%2018_14_48-SQL%20injection%20UNION%20attack%2C%20finding%20a%20column%20containing%20text%20%E2%80%94%20Mozilla%20Firefox.png)
 > In this case, the string data is: ```VnoDqj```
 2. Start by injecting the ```category``` parameter ```Gifts'+UNION+SELECT+'VnoDqj',NULL,NULL--``` which will return an error. This means that the first column is not a string
 3. And then ```Gifts'+UNION+SELECT+NULL,'VnoDqj',NULL--``` which will output the results of the original query and make the database print out ```VnoDqj```. This means that the second column is a string.
@@ -235,13 +235,13 @@ To do so, we will incrementally submit a series of ```UNION SELECT``` payloads t
 
 > The ```second column``` contains string data.
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab4.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab4.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
 
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%234/Lab-4.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%234/Lab-4.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%234/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%234/requirements.txt" target="_blank"><er>Requirements</er></a>:
 ```console
 $ pip3 install -r requirements.txt
 ```
@@ -395,7 +395,7 @@ SELECT column_name FROM information_schema.columns WHERE table_name='TableName'
 
 * 📹  **The entire process can be see in the clip below :**
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab5.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab5.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
@@ -461,9 +461,9 @@ root@kali# sqlmap --proxy=http://127.0.0.1:8080 -u 'https://0aa8007d033d30a9c0f2
 #### **<strong><font color="RosyBrown">Python3</font></strong>**
 ***
 
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%235/Lab-5.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%235/Lab-5.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%235/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%235/requirements.txt" target="_blank"><er>Requirements</er></a>:
 
 ```console
 $ pip3 install -r requirements.txt
@@ -556,7 +556,7 @@ SELECT * FROM products WHERE category = 'Gifts''
 
 * 📹  **The entire process can be see in the clip below :**
 
-<div><video controls src="https://github.com/YounesTasra-R4z3rSw0rd/YounesTasra.github.io_Img/blob/main/SQLi_Lab6.mp4?raw=true" muted="false" width="800" height="500"></video></div>
+<div><video controls src="https://github.com/younestasra/YounesTasra.github.io_Img/blob/main/SQLi_Lab6.mp4?raw=true" muted="false" width="800" height="500"></video></div>
 
 
 ### **<strong><font color="MediumPurple">Automated</font></strong>**
@@ -599,9 +599,9 @@ root@kali# sqlmap --proxy=http://127.0.0.1:8080 -u 'https://0aa8007d033d30a9c0f2
 #### **<strong><font color="RosyBrown">Python3</font></strong>**
 ***
 
-* You can find the source code <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%236/Lab-6.py" target="_blank"><er>here</er></a>
+* You can find the source code <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%236/Lab-6.py" target="_blank"><er>here</er></a>
 
-* <a href="https://github.com/YounesTasra-R4z3rSw0rd/Web-Security-Academy/blob/main/SQL%20Injection/Lab%236/requirements.txt" target="_blank"><er>Requirements</er></a>:
+* <a href="https://github.com/younestasra/Web-Security-Academy/blob/main/SQL%20Injection/Lab%236/requirements.txt" target="_blank"><er>Requirements</er></a>:
 
 ```console
 $ pip3 install -r requirements.txt

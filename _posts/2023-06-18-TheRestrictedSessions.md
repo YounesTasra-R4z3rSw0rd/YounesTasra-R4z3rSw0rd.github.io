@@ -17,7 +17,7 @@ image:
 ***
 
 ## **<strong><font color="Brown">Challenge Name</font></strong>**
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-21 01_42_16-The Restricted Sessions » CyberTalents — Mozilla Firefox.png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-21 01_42_16-The Restricted Sessions » CyberTalents — Mozilla Firefox.png" alt="">
 <center><i>The Restricted Sessions Challenge</i></center>
 <br/>
 
@@ -30,7 +30,7 @@ image:
 
 Navigating to the provided URL, you will be presented with the following web page:
 <br/>
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 21_55_21-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 21_55_21-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Main page</i></center>
 <br/>
 It says that the flag can only be seen to logged-in users, and since there is no login form and given the challenge name, it is certainly about ``Cookies`` and ``Sessions``.
@@ -38,7 +38,7 @@ It says that the flag can only be seen to logged-in users, and since there is no
 #### **<strong><font color="DarkKhaki">Source Code:</font></strong>**
 There is a JavaScript code in the code source of the web page which reveals something very interesting regarding the logic behind the check of logged-in users.
 <br/>
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 21_59_34-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 21_59_34-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>JavaScript code</i></center>
 <br/>
 
@@ -55,7 +55,7 @@ With that being said, let's send a request, using `curl`, to the main page `/` w
 ```shell
 curl http://shfjhg&.cybertalentslabs.com -H 'Cookie: PHPSESSID=1234567'
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_14_31-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_14_31-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Requesting the main page with PHPSESSID cookie</i></center>
 
 * The response says that the provided `PHPSESSID` does not figure in `data/session_store.txt` file.
@@ -64,7 +64,7 @@ Let's ``GET`` the content of this file, by running the following command:
 ```shell
 curl http://shfjhg&.cybertalentslabs.com/data/session_store.txt
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_17_42-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_17_42-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Stored sessions</i></center>
 
 * It looks like this file contains some PHPSESSID values (3 to be exact).
@@ -73,7 +73,7 @@ Let's try one of them and send a request to the main page:
 ```shell
 curl http://shfjhg&.cybertalentslabs.com -H 'Cookie: PHPSESSID=iuqwhe23eh23kej2hd2u3h2k23'
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_20_12-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_20_12-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>UserInfo Cookie</i></center>
 
 * The response implies that we need another cookie named `UserInfo` that needs to be sent along with `PHPSESSID`
@@ -82,7 +82,7 @@ Unfortunately, we don't have a valid username, but let's send a random username 
 ```shell
 curl http://shfjhg&.cybertalentslabs.com -H 'Cookie: PHPSESSID=iuqwhe23eh23kej2hd2u3h2k23; UserInfo=admin'
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_22_36-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_22_36-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Validation failed</i></center>
 
 * As expected, we got a `Validation failed` message as a response from the server.
@@ -97,7 +97,7 @@ Let's manually send a POST request, using `curl` as always, to this endpoint whi
 ```shell
 curl -X POST http://shfjhg&.cybertalentslabs.com -d 'PHPSESSID=iuqwhe23eh23kej2hd2u3h2k23'
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_32_34-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_32_34-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>JSON data</i></center>
 
 * The response is ``JSON`` data, which contains information of the user with the PHP session ID we provided.
@@ -109,12 +109,12 @@ At this point, we have a valid PHP session ID and a valid username. All that's l
 ```shell
 curl http://shfjhg&.cybertalentslabs.com -H 'Cookie: PHPSESSID=iuqwhe23eh23kej2hd2u3h2k23; UserInfo=john'
 ```
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_37_17-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_37_17-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Flag via cURL</i></center>
 <br/>
 
 * Using Firefox browser and Developer Tools (Storage):
 <br/>
-<img src="https://raw.githubusercontent.com/YounesTasra-R4z3rSw0rd/YounesTasra-R4z3rSw0rd.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_38_25-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
+<img src="https://raw.githubusercontent.com/younestasra/younestasra.github.io/main/assets/img/cybertalents-therestrictedsessions/2023-06-17 22_38_25-HACKING_MACHINE - VMware Workstation 17 Player (Non-commercial use only).png" alt="">
 <center><i>Flag via Firefox Dev Tools</i></center>
 <br/>
