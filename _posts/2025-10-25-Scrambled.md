@@ -5,7 +5,7 @@ date: 2025-10-25 12:00:00 +0100
 categories: [Active Directory, Machines]
 tags: [Active Directory, HackTheBox, Windows, Kerberos, NTLM disabled, Kerberoasting, Silver Ticket, MSSQL, xp_cmdshell, SeImpersonatePrivilege, GodPotato, impacket, ticketer]
 image:
-  path: /assets/img/ad-scrambled/scrambled.webp
+  path: /assets/img/ad-scrambled/scrambled.webp?v=2
 ---
 
 <div class="writeup medium" markdown="1">

@@ -5,7 +5,7 @@ date: 2025-10-11 12:00:00 +0100
 categories: [Active Directory, Machines]
 tags: [Active Directory, HackTheBox, Windows, BloodHound, Targeted Kerberoasting, gMSA, ReadGMSAPassword, ForceChangePassword, WriteOwner, AD Recycle Bin, Tombstone, ADCS, ESC15, CVE-2024-49019, certipy, bloodyAD]
 image:
-  path: /assets/img/ad-tombwatcher/tombwatcher.webp
+  path: /assets/img/ad-tombwatcher/tombwatcher.webp?v=2
 ---
 
 <div class="writeup medium" markdown="1">

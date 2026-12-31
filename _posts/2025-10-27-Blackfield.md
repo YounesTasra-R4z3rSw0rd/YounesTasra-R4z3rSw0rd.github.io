@@ -5,7 +5,7 @@ date: 2025-10-27 12:00:00 +0100
 categories: [Active Directory, Machines]
 tags: [Active Directory, HackTheBox, Windows, SMB, kerbrute, AS-REP Roasting, ForceChangePassword, BloodHound, LSASS, pypykatz, Backup Operators, SeBackupPrivilege, diskshadow, VSS, NTDS, secretsdump, Pass-the-Hash]
 image:
-  path: /assets/img/ad-blackfield/blackfield.webp
+  path: /assets/img/ad-blackfield/blackfield.webp?v=2
 ---
 
 <div class="writeup hard" markdown="1">
