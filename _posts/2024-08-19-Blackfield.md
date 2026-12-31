@@ -1,7 +1,7 @@
 ---
 title: HackTheBox | Blackfield
 description: Writeup of the hard-rated Windows Active Directory machine Blackfield from HackTheBox, chaining AS-REP roasting, a forced password change, an LSASS dump and Backup Operators to Domain Admin.
-date: 2025-10-27 12:00:00 +0100
+date: 2024-08-19 12:00:00 +0100
 categories: [Active Directory, Machines]
 tags: [Active Directory, HackTheBox, Windows, SMB, kerbrute, AS-REP Roasting, ForceChangePassword, BloodHound, LSASS, pypykatz, Backup Operators, SeBackupPrivilege, diskshadow, VSS, NTDS, secretsdump, Pass-the-Hash]
 image:

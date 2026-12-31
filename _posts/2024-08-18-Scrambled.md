@@ -1,7 +1,7 @@
 ---
 title: HackTheBox | Scrambled
 description: Writeup of the medium-rated Windows Active Directory machine Scrambled from HackTheBox, a Kerberos-only box featuring a Silver Ticket attack against MSSQL and a GodPotato SYSTEM escalation.
-date: 2025-10-25 12:00:00 +0100
+date: 2024-08-18 12:00:00 +0100
 categories: [Active Directory, Machines]
 tags: [Active Directory, HackTheBox, Windows, Kerberos, NTLM disabled, Kerberoasting, Silver Ticket, MSSQL, xp_cmdshell, SeImpersonatePrivilege, GodPotato, impacket, ticketer]
 image:
