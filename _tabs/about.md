@@ -6,7 +6,7 @@ order: 4
 
 <div class="about-hero">
   <p>
-    Hey, I'm Younes, or <strong>s0lluX</strong> online. I'm a pentester at SEKERA, and I've been poking at
+    Hey, I'm Younes, aka <strong>s0lluX</strong>. I'm a pentester at SEKERA, and I've been poking at
     web apps, APIs, Android apps and Active Directory for years now. I'm into red teaming, Windows internals and seeing how far AI can go in a pentest. I hack things,
     then write about it here.
   </p>
@@ -18,7 +18,7 @@ order: 4
     <a href="https://www.linkedin.com/in/younes-tasra" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
     <a href="https://github.com/YounesTasra-R4z3rSw0rd" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
     <a href="https://twitter.com/YounesTasra" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
-    <a href="https://app.hackthebox.com/profile/970515" target="_blank" rel="noopener"><i class="fas fa-cube"></i> Hack The Box</a>
+    <a href="https://app.hackthebox.com/profile/970515" target="_blank" rel="noopener"><i class="fas fa-cube"></i> HTB</a>
     <a href="https://www.chess.com/member/meruemski" target="_blank" rel="noopener"><i class="fas fa-chess-knight"></i> Chess</a>
   </p>
 </div>
