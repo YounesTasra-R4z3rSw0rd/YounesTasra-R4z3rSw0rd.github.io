@@ -187,3 +187,6 @@
   -webkit-mask: url('/assets/img/htb.webp') center / contain no-repeat;
   mask: url('/assets/img/htb.webp') center / contain no-repeat;
 }
+
+/* Medium-difficulty writeups: orange accent instead of green */
+.writeup.medium { --wu: #fbb03b; }
