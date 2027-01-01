@@ -6,7 +6,7 @@ order: 4
 
 <div class="about-hero">
   <p>
-    Hey, I'm Younes, aka <strong>s0lluX</strong>. I'm a pentester at SEKERA, and I've been poking at
+    Hey, I'm Younes, aka <strong>s0lluX</strong>. I'm an offensive security consultant and pentester, and I've been poking at
     web apps, APIs, Android apps and Active Directory for years now. I'm into red teaming, Windows internals and seeing how far AI can go in a pentest. I hack things,
     then write about it here.
   </p>
